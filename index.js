@@ -1,6 +1,8 @@
 require("dotenv").config();
+const cors = require("cors");
 const express=require('express');
 const app=express();
+app.use(cors());
 app.use(express.json())
 const {userModel,TodoModel}=require('./db')
 const JWT_SECRET = process.env.JWT_SECRET;
